@@ -1,0 +1,20 @@
+# Sobe 1 servidor + 2 clientes de sincronização.
+# Edite arquivos em ./volumes/cliente-a ou ./volumes/cliente-b e veja aparecer no outro.
+services:
+  servidor:
+    build: .
+    command: ["server", "--root", "/data", "--port", "9000"]
+    ports: ["9000:9000"]
+    volumes: ["./volumes/servidor:/data"]
+
+  cliente-a:
+    build: .
+    command: ["sync", "/sync", "--host", "servidor", "--interval", "2", "--client-id", "A", "-q"]
+    depends_on: [servidor]
+    volumes: ["./volumes/cliente-a:/sync"]
+
+  cliente-b:
+    build: .
+    command: ["sync", "/sync", "--host", "servidor", "--interval", "2", "--client-id", "B", "-q"]
+    depends_on: [servidor]
+    volumes: ["./volumes/cliente-b:/sync"]
