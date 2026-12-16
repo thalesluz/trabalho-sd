@@ -1,11 +1,17 @@
 # Relatório Técnico — Sistema Distribuído de Armazenamento e Sincronização de Arquivos
 
-> **Rascunho.** Complete nome(s), disciplina, professor e data, e revise o texto antes de entregar.
-
+**Universidade Federal de Uberlândia (UFU) — Faculdade de Computação (FACOM)**  
 **Disciplina:** Sistemas Distribuídos  
-**Aluno(s):** _preencher_  
-**Professor(a):** _preencher_  
-**Data:** _preencher_
+**Professor:** Dr. Diego Nunes Molinos  
+**Data da avaliação:** 15/12/2026
+
+**Acadêmicos:**
+
+* Arthur Martins Aguiar
+* Caio Canêdo Borges
+* Luiz Fellipe Silva Lima
+* Nicolas Nery Castro Silva
+* Thales Cavalheiro de Oliveira da Luz
 
 ## 1. Introdução
 
