@@ -4,7 +4,13 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-nenhuma%20(stdlib)-brightgreen)
 
-Trabalho final da disciplina de **Sistemas Distribuídos**: um sistema simplificado de
+Trabalho final da disciplina de **Sistemas Distribuídos** — Universidade Federal de Uberlândia
+(UFU), Faculdade de Computação (FACOM). Professor: Dr. Diego Nunes Molinos.
+
+**Equipe:** Arthur Martins Aguiar, Caio Canêdo Borges, Luiz Fellipe Silva Lima,
+Nicolas Nery Castro Silva e Thales Cavalheiro de Oliveira da Luz.
+
+Um sistema simplificado de
 armazenamento e sincronização de arquivos entre clientes e servidor, com foco em
 **transferência confiável** e **integridade**.
 
@@ -166,7 +172,7 @@ sdfs/
   cli.py        linha de comando (`sdfs ...`)
 tests/          testes automatizados (pytest)
 scripts/        demo.py (roteiro da apresentação), benchmark.py
-docs/           arquitetura, protocolo, roteiro de demonstração, relatório técnico (rascunho)
+docs/           arquitetura, protocolo, roteiro de demonstração, relatório técnico
 ```
 
 ## Documentação
@@ -174,7 +180,7 @@ docs/           arquitetura, protocolo, roteiro de demonstração, relatório t�
 * [`docs/arquitetura.md`](docs/arquitetura.md) — componentes, algoritmo de sincronização, decisões de projeto
 * [`docs/protocolo.md`](docs/protocolo.md) — especificação das mensagens
 * [`docs/demonstracao.md`](docs/demonstracao.md) — roteiro da demonstração
-* [`docs/relatorio.md`](docs/relatorio.md) — rascunho do relatório técnico
+* [`docs/relatorio.md`](docs/relatorio.md) — relatório técnico
 
 ## Limitações conhecidas
 
