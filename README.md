@@ -7,7 +7,7 @@
 Trabalho final da disciplina de **Sistemas Distribuídos** — Universidade Federal de Uberlândia
 (UFU), Faculdade de Computação (FACOM). Professor: Dr. Diego Nunes Molinos.
 
-**Equipe:** Arthur Martins Aguiar, Caio Canêdo Borges, Luiz Fellipe Silva Lima,
+**Equipe:** Arthur Martins Aguiar,Angelo Toshio Kaminise Alves, Caio Canêdo Borges, Luiz Fellipe Silva Lima,
 Nicolas Nery Castro Silva e Thales Cavalheiro de Oliveira da Luz.
 
 Um sistema simplificado de
