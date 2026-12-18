@@ -56,8 +56,6 @@ uploads em andamento em `.sdfs/parts/`.
 Há dois tipos de cliente: o **cliente de linha de comando** (`ls`, `upload`, `download`, `rm`) e
 o **cliente de sincronização** (`sync`), que mantém um diretório local espelhado.
 
-_(Inserir aqui o diagrama do README ou uma versão gráfica.)_
-
 ## 4. Protocolo
 
 Cada mensagem é um *frame* `[uint32 tamanho][cabeçalho JSON][payload binário]`. O cabeçalho
