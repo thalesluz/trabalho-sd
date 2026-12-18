@@ -8,6 +8,7 @@
 **Acadêmicos:**
 
 * Arthur Martins Aguiar
+* Angelo Toshio Kaminise Alves
 * Caio Canêdo Borges
 * Luiz Fellipe Silva Lima
 * Nicolas Nery Castro Silva
