@@ -189,8 +189,11 @@ meio-termo razoável e é o padrão.
 
 ## 10. Conclusão
 
-_(Resumir: requisitos atendidos, o que se aprendeu sobre falhas parciais, integridade,
-atomicidade e concorrência, e os resultados dos testes.)_
+Este trabalho apresentou o SDFS, um sistema de armazenamento e sincronização de arquivos em Python, usando apenas a biblioteca padrão. Todos os requisitos foram atendidos: listagem, upload e download em diretório delimitado, transferência em blocos sobre TCP, verificação de integridade com SHA-256 e sincronização entre dois ou mais clientes, sob demanda ou periódica.
+
+O desenvolvimento mostrou que a confiabilidade do TCP não basta para garantir uma transferência correta de ponta a ponta. Por isso, combinamos hash por bloco, retomada a partir do último bloco válido e publicação atômica dos arquivos. Na sincronização, o algoritmo de três vias e o controle de concorrência otimista trataram edições simultâneas sem perda de dados. Assim, o trabalho exercitou conceitos centrais de Sistemas Distribuídos, como falhas parciais, consistência, concorrência e atomicidade.
+
+A solução foi validada por 45 testes automatizados em integração contínua e por uma demonstração reproduzível. Como trabalhos futuros, destacam-se autenticação e criptografia (TLS), replicação do servidor e sincronização incremental.
 
 ## Referências
 
